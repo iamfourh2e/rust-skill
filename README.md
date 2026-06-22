@@ -13,7 +13,7 @@ Drop them into any Claude Code, Codex CLI, or SKILL.md-compatible agent and get 
 
 <a href="https://skillsmp.com"><img src="https://img.shields.io/badge/Browse_on-SkillsMP-6366f1?style=flat-square" alt="SkillsMP"></a>
 <a href="https://skillsmp.com/en/docs"><img src="https://img.shields.io/badge/SKILL.md-Documentation-0ea5e9?style=flat-square" alt="Docs"></a>
-<a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-22c55e?style=flat-square" alt="MIT License"></a>
+<img src="https://img.shields.io/badge/license-MIT-22c55e?style=flat-square" alt="MIT License">
 
 </div>
 
@@ -195,19 +195,19 @@ Enforced coding standards for AI agents working on this codebase:
 
 ```bash
 # Add the backend-rust skill
-claude skill add https://github.com/<your-username>/rust-skill/skills/backend-rust
+claude skill add https://github.com/iamfourh2e/rust-skill/skills/backend-rust
 
 # Or add all skills at once
-claude skill add https://github.com/<your-username>/rust-skill/skills/backend-rust
-claude skill add https://github.com/<your-username>/rust-skill/skills/frontend-web
-claude skill add https://github.com/<your-username>/rust-skill/skills/deployment
-claude skill add https://github.com/<your-username>/rust-skill/skills/terminal-fish
+claude skill add https://github.com/iamfourh2e/rust-skill/skills/backend-rust
+claude skill add https://github.com/iamfourh2e/rust-skill/skills/frontend-web
+claude skill add https://github.com/iamfourh2e/rust-skill/skills/deployment
+claude skill add https://github.com/iamfourh2e/rust-skill/skills/terminal-fish
 ```
 
 ### Install via OpenAI Codex CLI
 
 ```bash
-codex skill add https://github.com/<your-username>/rust-skill/skills/backend-rust
+codex skill add https://github.com/iamfourh2e/rust-skill/skills/backend-rust
 ```
 
 ### Manual install
@@ -215,7 +215,7 @@ codex skill add https://github.com/<your-username>/rust-skill/skills/backend-rus
 Clone the repo and reference the skill files locally in your agent configuration:
 
 ```bash
-git clone https://github.com/<your-username>/rust-skill.git
+git clone https://github.com/iamfourh2e/rust-skill.git
 ```
 
 ---
